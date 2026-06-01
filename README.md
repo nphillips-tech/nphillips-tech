@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Nick!
 
-<!--
-**nphillips-tech/nphillips-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile. I am a Technical Implementations specialist currently building the bridge toward Cloud Engineering and Site Reliability Engineering (SRE). 
 
-Here are some ideas to get you started:
+## My "Why"
+With a strong background in deploying systems infrastructure, hardware configurations, and networking on the implementation side, my goal is to transition my skills into full-scale cloud architecture and automated infrastructure. I am documenting my entire 6-9 month learning progression live on this profile.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Tech Stack & Growth Tracker
+* **Systems & Automation:** Linux (Bash), Git (Currently mastering)
+* **Targeting Next:** Systems-focused Python, Core Cloud Networking
+* **Infrastructure Goals:** AWS Solutions Architect Associate, Terraform, Docker, Kubernetes
+
+## Quick Links
+* **My Active Learning Board:** [cloud-position-roadmap](https://github.com/nphillips-tech/cloud-position-roadmap)
