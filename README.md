@@ -1,14 +1,28 @@
-# Hi, I'm Nick!
+# Hi, I'm Nick Phillips | Specializing in Cloud & Infrastructure Automation
 
-Welcome to my GitHub profile. I am a Technical Implementations specialist currently building the bridge toward Cloud Engineering and Site Reliability Engineering (SRE). 
+Focusing on scalable cloud architecture, systems administration, and infrastructure orchestration. I specialize in building deterministic automation pipelines that bridge local enterprise systems with cloud resources.
 
-## My "Why"
-With a strong background in deploying systems infrastructure, hardware configurations, and networking on the implementation side, my goal is to transition my skills into full-scale cloud architecture and automated infrastructure. I am documenting my entire 6-9 month learning progression live on this profile.
+---
 
-## Current Tech Stack & Growth Tracker
-* **Systems & Automation:** Linux (Bash), Git (Currently mastering)
-* **Targeting Next:** Systems-focused Python, Core Cloud Networking
-* **Infrastructure Goals:** AWS Solutions Architect Associate, Terraform, Docker, Kubernetes
+## Core Technology Stack
 
-## Quick Links
-* **My Active Learning Board:** [cloud-position-roadmap](https://github.com/nphillips-tech/cloud-position-roadmap)
+* **Cloud Infrastructure:** Amazon Web Services (AWS) — IAM, S3, EC2, VPC Networking
+* **Automation & Scripting:** Python 3 (Boto3 SDK), Bash Shell Scripting
+* **Operating Systems:** Linux (Ubuntu/Debian Systems Administration)
+* **DevOps & Version Control:** Git, GitHub, Infrastructure as Code (IaC) Design
+
+---
+
+## Featured Active Repositories
+
+### [Python Automation & Infrastructure Foundations](https://github.com/nphillips-tech/python-projects-basics)
+An engineering logbook and code portfolio documenting my hands-on transition into cloud automation. 
+* **Key Implementations:** Programmatic EC2 compute provisioning, multi-file local fleet backup engines, defensive JSON parsing, and fault-tolerant API exception handling.
+* **Languages/Tools:** Python, Boto3, Linux CLI, Git.
+
+---
+
+## Technical Focus Areas
+* Transitioning traditional systems engineering workloads into automated, repeatable code blocks.
+* Studying architectural design patterns for high-availability, fault-tolerant cloud solutions (Targeting AWS Solutions Architect – Associate).
+* Exploring local network isolation and secure programmatic identity delegation (IAM Least Privilege).
